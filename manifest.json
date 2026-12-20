@@ -1,0 +1,26 @@
+{
+  "name": "달빛 타로",
+  "short_name": "달빛 타로",
+  "description": "메이저 아르카나 22장으로 보는 오늘의 타로. 말로 질문하고 카드를 직접 뽑아 보세요.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#140e1d",
+  "theme_color": "#191224",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
